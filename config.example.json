@@ -1,0 +1,6 @@
+{
+  "stations": [
+    {"name": "Lighthouse A", "mac": "REPLACE_WITH_OWN_BLE_MAC", "id": "REPLACE_WITH_FOUR_COMMAND_BYTES"},
+    {"name": "Lighthouse B", "mac": "REPLACE_WITH_OWN_BLE_MAC", "id": "REPLACE_WITH_FOUR_COMMAND_BYTES"}
+  ]
+}

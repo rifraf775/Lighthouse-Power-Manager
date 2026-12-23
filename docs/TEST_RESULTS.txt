@@ -1,0 +1,30 @@
+test_check_no_runtime (test_manager.ConfigTests.test_check_no_runtime) ... ok
+test_default_id_rejected (test_manager.ConfigTests.test_default_id_rejected) ... ok
+test_duplicate_address_rejected (test_manager.ConfigTests.test_duplicate_address_rejected) ... ok
+test_duplicate_id_rejected (test_manager.ConfigTests.test_duplicate_id_rejected) ... ok
+test_individual_id (test_manager.ConfigTests.test_individual_id) ... ok
+test_invalid_type_rejected (test_manager.ConfigTests.test_invalid_type_rejected) ... ok
+test_missing_config (test_manager.ConfigTests.test_missing_config) ... ok
+test_placeholder_rejected (test_manager.ConfigTests.test_placeholder_rejected) ... ok
+test_valid (test_manager.ConfigTests.test_valid) ... ok
+test_active_shutdown_sends_nothing (test_manager.EngineTests.test_active_shutdown_sends_nothing) ... ok
+test_cancelled_write_leaves_unknown (test_manager.EngineTests.test_cancelled_write_leaves_unknown) ... ok
+test_failed_b_retries_without_resending_a (test_manager.EngineTests.test_failed_b_retries_without_resending_a) ... ok
+test_failure_on_first_does_not_block_second (test_manager.EngineTests.test_failure_on_first_does_not_block_second) ... ok
+test_full_cycle (test_manager.EngineTests.test_full_cycle) ... ok
+test_idle_once_then_shutdown_skips (test_manager.EngineTests.test_idle_once_then_shutdown_skips) ... ok
+test_sleep_retries_after_failure (test_manager.EngineTests.test_sleep_retries_after_failure) ... ok
+test_start_while_vr_running (test_manager.EngineTests.test_start_while_vr_running) ... ok
+test_stop_during_wake (test_manager.EngineTests.test_stop_during_wake) ... ok
+test_unknown_detection_suppresses_writes (test_manager.EngineTests.test_unknown_detection_suppresses_writes) ... ok
+test_ack_validation (test_manager.ProtocolTests.test_ack_validation) ... ok
+test_sleep (test_manager.ProtocolTests.test_sleep) ... ok
+test_wake (test_manager.ProtocolTests.test_wake) ... ok
+test_guard_prevents_stale_sleep_after_connect (test_manager.TransportTests.test_guard_prevents_stale_sleep_after_connect) ... ok
+test_mock_connection_failure (test_manager.TransportTests.test_mock_connection_failure) ... ok
+test_mock_gatt_transaction (test_manager.TransportTests.test_mock_gatt_transaction) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.019s
+
+OK
