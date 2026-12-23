@@ -1,0 +1,15 @@
+config.json
+logs/
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.lock
+/evidence/
+/private/
+/LighthousePM-v04-backup-*/
+*.webp
+*.png
+*.jpg
+*.jpeg
+*.zip
